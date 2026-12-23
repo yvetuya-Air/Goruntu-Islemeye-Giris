@@ -1,0 +1,6 @@
+test_index,path,actual_class,predicted_class
+13,/content/caltech101_split_seed42/test/airplanes/image_0251.jpg,airplanes,bonsai
+37,/content/caltech101_split_seed42/test/Motorbikes/image_0235.jpg,Motorbikes,bonsai
+69,/content/caltech101_split_seed42/test/watch/image_0103.jpg,watch,butterfly
+70,/content/caltech101_split_seed42/test/watch/image_0109.jpg,watch,bonsai
+89,/content/caltech101_split_seed42/test/watch/image_0231.jpg,watch,bonsai
